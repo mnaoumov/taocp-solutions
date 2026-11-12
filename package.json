@@ -21,7 +21,6 @@
   "overrides": {
     "eslint-plugin-import": "npm:eslint-plugin-import-x@latest",
     "katex": "^0.19.1",
-    "re2js": "^2.9.1",
     "type-fest": "latest"
   },
   "devDependencies": {
