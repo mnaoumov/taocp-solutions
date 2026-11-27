@@ -27,6 +27,7 @@
     "katex",
     "latexmk",
     "Mathmode",
+    "MMIX",
     "mnaoumov",
     "nonstopmode",
     "Pdflatex",
@@ -37,6 +38,7 @@
     "summands",
     "synctex",
     "TAOCP",
+    "theartofcomputerprogramming",
     "TSES",
     "xleftmargin",
     "xrightmargin"
