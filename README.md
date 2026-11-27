@@ -24,6 +24,17 @@ My solutions to exercises from **The Art of Computer Programming** by Donald E. 
     - [1.2.7. Harmonic Numbers](<./1. Basic Concepts/1.2. Mathematical Preliminaries/1.2.7. Harmonic Numbers/>)
     - [1.2.8. Fibonacci Numbers](<./1. Basic Concepts/1.2. Mathematical Preliminaries/1.2.8. Fibonacci Numbers/>)
 
+## See also
+
+| Project | Features | How `taocp-solutions` differs |
+| --- | --- | --- |
+| [`taocp`](https://github.com/ricbit/taocp) | LaTeX write-ups of Volume 1 and Volume 4 Fascicle 6 exercises, and of Concrete Mathematics, one document per book with its PDF; Python and C++ programs for some exercises | Same goal as: LaTeX solutions to Volume 1; one `.tex` file per exercise, each built to its own PDF; a README per section with the book and PDF pages of its text, exercises and answers; unsolved exercises tagged |
+| [`TAOCP Solutions Manual`](https://github.com/QuantamHD/TAOCP-Solutions) | One LaTeX document for chapter 1, released as a PDF | Same goal as: LaTeX solutions to chapter 1; one file and one PDF per exercise rather than one manual; section READMEs with page references |
+| [`The Little Book of the Art of Computer Programming Solutions`](https://github.com/little-book-of/taocp-solutions) | Markdown solutions, one file per section of Volume 1, built by Quarto into a website, PDF and EPUB; a Chinese draft; open to contributions | Same goal as: worked solutions to Volume 1; LaTeX, one file per exercise; no website or EPUB; one author's own attempts |
+| [`theartofcomputerprogramming/exercises`](https://github.com/theartofcomputerprogramming/exercises) | A reading group's shared repo of solution submissions, a folder per exercise, starting with the MMIX fascicle | Same goal as: solutions to chapter 1; one author's LaTeX solutions to Volume 1 in book order, each built to a PDF |
+
+Last searched for similar projects on 2026-11-27.
+
 ## Filing an issue (for AI agents and humans)
 
 Open issues through the [issue forms](https://github.com/mnaoumov/taocp-solutions/issues/new/choose), not as blank issues.
