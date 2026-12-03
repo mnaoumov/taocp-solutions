@@ -57,15 +57,13 @@ function naturalCompare(a: string, b: string): number {
     const an = parseInt(ap, 10);
     const bn = parseInt(bp, 10);
 
-    if (!Number.isNaN(an) && !Number.isNaN(bn)) {
-      if (an !== bn) {
-        return an - bn;
-      }
-    } else {
+    if (Number.isNaN(an) || Number.isNaN(bn)) {
       const cmp = ap.localeCompare(bp);
       if (cmp !== 0) {
         return cmp;
       }
+    } else if (an !== bn) {
+      return an - bn;
     }
   }
   return 0;
