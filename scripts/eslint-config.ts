@@ -10,19 +10,6 @@ export const configs = defineEslintConfigs({
         rules: {
           // Stricter than the shared config, which leaves these off.
           '@stylistic/no-extra-semi': 'error',
-          '@stylistic/object-curly-newline': [
-            'error',
-            {
-              ExportDeclaration: {
-                minProperties: 2,
-                multiline: true
-              },
-              ImportDeclaration: {
-                minProperties: 2,
-                multiline: true
-              }
-            }
-          ],
           '@stylistic/operator-linebreak': [
             'error',
             'before',
